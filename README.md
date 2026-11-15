@@ -12,7 +12,7 @@
 
 <p align="center">
   <a href="https://github.com/nextube-project/NeXTube/releases/latest">
-    <img src="https://img.shields.io/badge/Release-v1.0.0-E50914?style=for-the-badge&logo=android&logoColor=white" alt="Latest Release" />
+    <img src="https://img.shields.io/badge/Release-v1.0.1-E50914?style=for-the-badge&logo=android&logoColor=white" alt="Latest Release" />
   </a>
   <a href="https://t.me/nextubeproject">
     <img src="https://img.shields.io/badge/Telegram-NeXTube%20Official-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram Channel" />
