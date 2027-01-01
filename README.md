@@ -58,10 +58,20 @@ Compare the SHA-256 hash of `NeXTube-v1.3.2.apk` with the value below. On Window
 
 ## Screenshots
 
-<p align="center">
-  <a href="screenshots/general-settings.png"><img src="screenshots/general-settings.png" width="300" alt="General settings in dark mode with a floating video above NeXTube’s navigation bar" /></a><br />
-  <em>Keep watching in the mini-player while you customize the bottom tabs.</em>
-</p>
+<table align="center">
+  <tr>
+    <td align="center"><a href="screenshots/home.webp"><img src="screenshots/home.webp" width="245" alt="Video feed with music playback controls" /></a><br /><strong>Home</strong></td>
+    <td align="center"><a href="screenshots/music.webp"><img src="screenshots/music.webp" width="245" alt="Mood filters and recently played tracks" /></a><br /><strong>Music</strong></td>
+    <td align="center"><a href="screenshots/subscriptions.webp"><img src="screenshots/subscriptions.webp" width="245" alt="Import subscriptions while watching a floating video" /></a><br /><strong>Subscriptions</strong></td>
+  </tr>
+</table>
+
+<table align="center">
+  <tr>
+    <td align="center"><a href="screenshots/profile.webp"><img src="screenshots/profile.webp" width="245" alt="Switch profiles and browse your library" /></a><br /><strong>Profile</strong></td>
+    <td align="center"><a href="screenshots/general-settings.png"><img src="screenshots/general-settings.png" width="245" alt="Choose which tabs appear in the navigation bar" /></a><br /><strong>Settings</strong></td>
+  </tr>
+</table>
 
 <details>
 <summary>View screenshots from an earlier release</summary>
