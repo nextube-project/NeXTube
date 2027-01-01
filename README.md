@@ -1,35 +1,64 @@
 <p align="center">
-  <img src="logo.png" width="120" height="120" alt="NeXTube Logo" style="border-radius: 24px;" />
+  <img src="logo.png" width="100" height="100" alt="NeXTube logo" />
 </p>
 
 <h1 align="center">NeXTube</h1>
 
 <p align="center">
-  <b>The Next-Generation, Ad-Free Video Streaming Client for Android.</b>
-  <br />
-  Fast. Lightweight. Distraction-Free.
+  Watch videos, browse Shorts and listen to music on Android.<br />
+  Use local profiles without signing in to Google.
 </p>
 
 <p align="center">
-  <a href="https://github.com/nextube-project/NeXTube/releases/latest">
-    <img src="https://img.shields.io/badge/Release-v1.0.1-E50914?style=for-the-badge&logo=android&logoColor=white" alt="Latest Release" />
-  </a>
-  <a href="https://t.me/nextubeproject">
-    <img src="https://img.shields.io/badge/Telegram-NeXTube%20Official-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram Channel" />
-  </a>
-  <img src="https://img.shields.io/badge/Platform-Android%208.0+-000000?style=for-the-badge&logo=googleplay&logoColor=white" alt="Platform" />
-  <img src="https://img.shields.io/badge/License-MIT-gray?style=for-the-badge" alt="License" />
+  <a href="https://github.com/nextube-project/NeXTube/releases/latest"><img src="https://img.shields.io/github/v/release/nextube-project/NeXTube?label=stable&color=24834a" alt="Latest stable release" /></a>
+  <a href="https://github.com/nextube-project/NeXTube/releases/tag/v1.3.2"><img src="https://img.shields.io/badge/preview-v1.3.2-e50943" alt="Preview v1.3.2" /></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-555" alt="MIT license" /></a>
+  <a href="https://t.me/nextubeproject"><img src="https://img.shields.io/badge/Telegram-Updates-228acb" alt="Telegram updates" /></a>
 </p>
 
-<p align="center">
-  <a href="https://github.com/nextube-project/NeXTube/releases/latest">
-    <img src="https://img.shields.io/badge/Download-NeXTube%20APK%20(v1.0.0)-red?style=for-the-badge&logo=android&logoColor=white" alt="Download NeXTube" height="42" />
-  </a>
-</p>
+## Download
 
----
+| Version | Choose this for | Android APK |
+| --- | --- | --- |
+| [Stable v1.0.1](https://github.com/nextube-project/NeXTube/releases/tag/v1.0.1) | The current stable release | [Download v1.0.1](https://github.com/nextube-project/NeXTube/releases/download/v1.0.1/NeXTube-v1.0.1.apk) |
+| [Preview v1.3.2](https://github.com/nextube-project/NeXTube/releases/tag/v1.3.2) | Testing the new player, Music mode and profiles | [Download v1.3.2](https://github.com/nextube-project/NeXTube/releases/download/v1.3.2/NeXTube-v1.3.2.apk) |
 
-## 📱 Screenshots
+**Known issues in the preview** — Playback may stall after seeking. Some sources require sign-in or return HTTP 403, so downloads may fail even when a video plays.
+
+## What’s new in v1.3.2
+
+- **Video playback** uses Media3 ExoPlayer for compatible streams, with an embedded player fallback. A temporary cache helps when you seek back.
+- **Music mode** replaces the video with a dedicated player and prefers an audio stream when available. Browse music by mood or control playback from the floating mini-player.
+- **Local profiles** keep history, playlists and preferences separate on the same device.
+- **Navigation** hides the bottom bar as you scroll down the watch page and brings it back when you scroll up.
+- **Comments and downloads** have clearer loading and error states. You can load more comments and pause or resume supported transfers.
+
+## Install or update
+
+The preview requires Android 7.0 (API 24) or newer. Keep Android System WebView up to date.
+
+1. Download the APK for your chosen version above.
+2. Open it on your Android device. If prompted, allow the app opening the file to install unknown apps.
+3. Tap **Install** or **Update**. You can turn off the installation permission afterward.
+
+**Upgrading from v1.0.1?** Both releases use the same signing certificate. Install the preview over the existing release.
+
+**Using a debug build?** Android prevents an in-place update when signing keys differ. Back up any data you want to keep before uninstalling. Uninstalling clears local app data.
+
+<details>
+<summary>Verify the v1.3.2 APK</summary>
+
+Compare the SHA-256 hash of `NeXTube-v1.3.2.apk` with the value below. On Windows, run `Get-FileHash .\NeXTube-v1.3.2.apk` in PowerShell from the download folder.
+
+```text
+04ca13dfce20f24faeb69a9b37e919b23f9dc95660ccb448ed16d26dab548aaa
+```
+
+</details>
+
+## Screenshots
+
+These screenshots show an earlier release. The preview has updated controls and navigation.
 
 <p align="center">
   <img src="screenshots/home_feed.jpg" width="23%" alt="Home Feed" />
@@ -41,54 +70,14 @@
   <img src="screenshots/you_profile.jpg" width="23%" alt="Profile & Settings" />
 </p>
 
----
+## Build and contribute
 
-## 💬 Community & Direct APK Updates
+See [BUILD.md](BUILD.md) for setup, testing and Android signing instructions. NeXTube uses React, Capacitor and Android Media3.
 
-Join our official Telegram channel for early previews, instant release notifications, and direct 1-tap APK downloads:
-👉 **[Join @nextubeproject on Telegram](https://t.me/nextubeproject)**
+[Report an issue](https://github.com/nextube-project/NeXTube/issues) with your app version, device, Android version and steps to reproduce the problem. For playback issues, include the playback engine shown in **Playback details** and the error message.
 
----
+Follow [@nextubeproject on Telegram](https://t.me/nextubeproject) for release announcements.
 
-## ✨ Features
+## License
 
-- 🚫 **Zero Video Ads:** Stream uninterrupted without pre-roll ads, mid-roll interruptions, or annoying popups.
-- 🪟 **Floating Picture-in-Picture (PiP):** Freely draggable miniplayer that lets you watch while using any other application.
-- 🔄 **1-Tap Subscriptions Sync:** Effortlessly sync your subscriptions directly to your local device in seconds.
-- 🎧 **Background Audio Playback:** Listen to podcasts, music, and streams with your screen off or in the background.
-- ⚡ **Native Hardware Acceleration:** Smooth 60/120Hz gesture animations, zero lag, and ultra-fast start times.
-- 💬 **Interactive Comments & Descriptions:** Read discussions, check video chapters, and interact through native slide sheets.
-- 🔒 **Privacy-First:** No invasive account mandatory for streaming, zero background telemetry, and zero bloat.
-
----
-
-## 📥 How to Install
-
-1. Download the latest **`NeXTube-v1.0.0.apk`** from our [**Releases Page**](https://github.com/nextube-project/NeXTube/releases/latest) or directly from [**Telegram**](https://t.me/nextubeproject).
-2. Open the downloaded APK on your Android device.
-3. If prompted, allow **"Install Unknown Apps"** for your browser, Telegram, or file manager.
-4. Tap **Install** and launch **NeXTube**!
-
----
-
-## 💡 Troubleshooting & Requirements
-
-- **Android Version:** Android 8.0 (Oreo) or higher.
-- **Architectures Supported:** `arm64-v8a`, `armeabi-v7a`, `x86_64`.
-- **Issues / Suggestions:** Have a bug or feature request? Submit an [Issue](https://github.com/nextube-project/NeXTube/issues) or chat on [Telegram](https://t.me/nextubeproject).
-
----
-
-## ☕ Support the Project
-
-NeXTube is maintained independently. If you love the app and want to support continued development, consider starring ⭐ the repository and sharing it with friends!
-
----
-
-## Building NeXTube
-
-See [BUILD.md](BUILD.md) for Android build and signing instructions. The 1.3.2 preview uses Media3 for compatible streams. Some videos may stall after seeking, and offline downloads depend on source availability. The latest stable release remains available above.
-
-## ⚖️ Disclaimer
-
-NeXTube is an independent project and is not affiliated with, endorsed by, or associated with Google LLC or YouTube. All trademarks and brand names are the property of their respective owners.
+NeXTube is available under the [MIT License](LICENSE). It is an independent project and is not affiliated with or endorsed by Google or YouTube.
