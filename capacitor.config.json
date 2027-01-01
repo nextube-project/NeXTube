@@ -1,0 +1,14 @@
+{
+  "appId": "com.tubeyoux.mobile",
+  "appName": "NeXTube",
+  "webDir": "dist",
+  "bundledWebRuntime": false,
+  "server": {
+    "androidScheme": "https"
+  },
+  "plugins": {
+    "CapacitorHttp": {
+      "enabled": true
+    }
+  }
+}

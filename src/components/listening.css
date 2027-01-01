@@ -1,0 +1,72 @@
+
+:root{--track-pad:7px;--track-cover:54px}
+:root[data-density=compact]{--track-pad:4px;--track-cover:44px}
+:root[data-density=roomy]{--track-pad:12px;--track-cover:66px}
+.music-home .track{padding:var(--track-pad) 0}
+.music-home .track .cover{width:var(--track-cover);height:var(--track-cover);border-radius:8px}
+.cover{aspect-ratio:1;object-fit:cover;flex:none}
+.vinyl{display:grid;place-items:center;background:linear-gradient(138deg,hsl(var(--tone) 45% 48%),hsl(var(--tone) 38% 14%));color:#ffffffbf}
+.music-heading,.music-section{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.music-home .music-heading button,.music-home .music-section button{display:flex;align-items:center;gap:6px;font-weight:600;font-size:14px}
+.music-home .music-section h2{margin:14px 0}
+.music-home .sleeves{display:flex;overflow:auto;gap:14px;scrollbar-width:none;scroll-snap-type:x proximity;padding:0 16px 10px;margin:0 -16px}
+.music-home .sleeves button{width:clamp(118px,36vw,168px);flex:none;scroll-snap-align:center}
+.sleeves .cover{display:grid;width:100%;border-radius:12px;margin-bottom:8px}
+.sleeves b,.sleeves small,.track-info small,.dock-open b,.dock-open small{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.sleeves b{font-size:14px}
+.sleeves small,.dock-open small,.track-info small{color:var(--yt-text-secondary);margin-top:4px}
+.music-home .search-chips{margin-top:4px}
+.music-home input[type=search]{width:100%;color:inherit;background:var(--yt-chip-bg);border:0;border-radius:14px;padding:12px;font-size:16px}
+.music-home p{color:var(--yt-text-secondary);font-size:14px;line-height:1.5;padding:12px 0}
+.music-home .track button{padding:0}
+.music-home .track button:not(:first-child){justify-content:center;min-width:34px}
+.yt-watch-page-container>.nx-music.listening{isolation:isolate;position:relative;padding-inline:max(20px,calc((100% - 420px)/2));overflow-x:hidden}
+.listening>.ambient{position:absolute;inset:-15%;width:130%;height:95%;max-height:none;z-index:-1;filter:blur(36px) saturate(1.3);opacity:.32;pointer-events:none;mask-image:linear-gradient(black 20%,transparent);object-fit:cover}
+.listening .art-stage{width:min(100%,40dvh);aspect-ratio:1;display:grid;place-items:center;touch-action:pan-x;margin:0 auto 19px}
+.art-stage>.cover{width:100%;border-radius:16px;box-shadow:0 10px 30px #0003}
+.track-info{display:flex;align-items:center;gap:12px;width:100%;justify-content:space-between}
+.track-info>div,.dock-open span{min-width:0}
+.track-info strong{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:21px;line-height:1.22;letter-spacing:-.4px}
+.track-info button[aria-pressed=true]{color:#ed345b}
+.listening .music-scrub input{appearance:none;background:linear-gradient(to right,currentColor var(--played),#8886 var(--played)) center/100% 4px no-repeat;color:inherit}
+.listening .music-scrub input::-webkit-slider-thumb{appearance:none;width:13px;height:13px;border-radius:50%;background:currentColor}
+.listening .nx-row.tools button{display:flex;flex-direction:column;font-size:11px;gap:6px;padding:5px 2px;min-width:44px}
+.listening .tools svg{width:21px}
+.listening .up-next{width:100%;background:var(--yt-chip-bg);padding:14px;border-radius:14px;display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:14px}
+.listening .timed,.tone-controls{display:flex;flex-direction:column;width:100%;height:100%;min-height:0;gap:9px;overflow:auto;touch-action:pan-y}
+.timed>div{flex:1;position:relative;overflow:auto;mask-image:linear-gradient(transparent,#000 12%,#000 88%,transparent);padding-block:20%}
+.timed>div button{display:block;width:100%;font-size:21px;font-weight:650;line-height:1.3;text-align:left;opacity:.48;transition:opacity .25s}
+.timed>div button[aria-current=true]{opacity:1}
+.timed label,.tone-controls button{padding:10px;text-align:center;background:var(--yt-chip-bg);border-radius:18px}
+.tone-controls label{display:flex;align-items:center;gap:10px;min-height:36px;font-size:14px;justify-content:space-between}
+.tone-controls input{min-width:0;flex:1}
+.tone-controls select{padding:8px;background:var(--yt-chip-bg);border:none;border-radius:8px;color:inherit}
+.nx-docked{left:9px!important;right:9px!important;bottom:calc(var(--yt-nav-height) + env(safe-area-inset-bottom) + 7px)!important;width:auto!important;height:66px!important;transform:none!important;border:1px solid #8883!important;box-shadow:0 5px 20px #0003!important;touch-action:auto!important;background:var(--yt-bg-elevated)!important}
+.nx-docked>.yt-player-aspect-box{position:absolute!important;opacity:0!important;pointer-events:none}
+.dock-content{display:flex;position:absolute;inset:0;align-items:center;padding:6px 8px;color:var(--yt-text-primary)}
+.dock-content button{background:none;border:0;color:inherit;min-width:42px;min-height:46px;display:grid;place-items:center}
+.dock-content .dock-open{display:flex;align-items:center;gap:10px;flex:1;min-width:0;text-align:left}
+.dock-open .cover{width:46px;border-radius:8px}
+.dock-content i{height:3px;background:#f32350;position:absolute;bottom:0;left:0;transition:width .25s linear}
+.mobile-wrapper:has(.nx-docked) .mobile-body{padding-bottom:calc(151px + env(safe-area-inset-bottom))}
+@media(orientation:landscape) and (min-width:560px){
+ .yt-watch-page-container>.nx-music.listening{padding:6px 22px;grid-template-columns:38% 1fr}
+ .listening>.art-stage{grid-area:1/1/9/2!important;width:100%;max-width:80dvh}
+ .listening>.ambient{grid-area:auto!important}
+ .listening .nx-row{margin:0}
+}
+@media(prefers-reduced-motion:no-preference){
+ .listening .cover,.sleeves .cover{animation:cover-in .32s cubic-bezier(.2,.8,.2,1)}
+ .nx-docked,.track-info{animation:nx-up .22s ease-out}
+ .listening .ambient{animation:soft-in .5s ease-out}
+ @keyframes cover-in{from{opacity:.3;scale:.96;translate:0 7px}}
+ @keyframes soft-in{from{opacity:0}}
+}
+
+.listening .art-stage:has(.timed),.listening .art-stage:has(.tone-controls){touch-action:pan-y;grid-template-rows:minmax(0,1fr);min-width:0}
+.timed>div button{justify-content:flex-start}
+.listening .ambient[hidden]{display:none}
+:root[data-density=compact] .library .lib-row{min-height:46px;padding-block:6px}
+:root[data-density=roomy] .library .lib-row{min-height:72px;padding-block:14px}
+:root[data-density=compact] .mobile-body .yt-video-info{padding-block:7px}
+:root[data-density=roomy] .mobile-body .yt-video-info{padding-block:18px}

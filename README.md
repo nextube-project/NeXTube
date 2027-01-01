@@ -85,6 +85,10 @@ NeXTube is maintained independently. If you love the app and want to support con
 
 ---
 
+## Building NeXTube
+
+See [BUILD.md](BUILD.md) for Android build and signing instructions. The 1.3.2 preview uses Media3 for compatible streams. Some videos may stall after seeking, and offline downloads depend on source availability. The latest stable release remains available above.
+
 ## ⚖️ Disclaimer
 
 NeXTube is an independent project and is not affiliated with, endorsed by, or associated with Google LLC or YouTube. All trademarks and brand names are the property of their respective owners.

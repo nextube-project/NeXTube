@@ -1,0 +1,61 @@
+
+.library {
+  --rule:var(--yt-border);
+  max-width:650px;
+  margin:auto;
+  padding:0 18px 42px;
+  font:15px/1.45 var(--yt-font);
+  color:var(--yt-text-primary);
+}
+.library button,.library input,.library textarea,.library select {font:inherit;color:inherit}
+.library button {display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;background:none;border:0;cursor:pointer}
+.library button:active:not(:disabled) {background:var(--yt-chip-bg)}
+.library h1 {font-size:21px;line-height:1.25;letter-spacing:-.5px;overflow-wrap:anywhere}
+.library h2 {font-size:14px;color:var(--yt-text-secondary);font-weight:600;margin:24px 0 4px;padding-top:16px;border-top:1px solid var(--rule)}
+.library hr {margin:14px 0 8px;border:0;border-top:1px solid var(--rule)}
+.library p {margin:12px 0 18px;font-size:14px;line-height:1.55;color:var(--yt-text-secondary)}
+.library small,.identity span,.library em {display:block;font-style:normal;font-size:13px;font-weight:400;color:var(--yt-text-secondary);margin-top:3px}
+.library strong {font-size:15px;font-weight:500}
+.identity,.library-bar,.library-tools,.create-list,.saved {display:flex;align-items:center;gap:12px}
+.identity {padding:24px 0 18px}
+.identity img,.edit-profile img {width:66px;height:66px;border-radius:50%;object-fit:cover}
+.identity div,.saved>button:first-child {flex:1;min-width:0}
+.identity h1 {font-size:23px}
+.identity span,.library em {overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.identity button,.library-bar button,.saved>button:last-child:not(:first-child){width:44px}
+.library-bar {position:sticky;top:0;background:var(--yt-bg);margin:0 -10px 10px;min-height:58px;gap:5px;z-index:3}
+.library-bar h1{font-size:19px}
+.library .lib-row {display:flex;align-items:center;justify-content:flex-start;width:100%;text-align:left;gap:14px;min-height:56px;padding:12px 0;cursor:pointer}
+.lib-row>span {flex:1;min-width:0;overflow-wrap:anywhere}
+.lib-row strong {display:block}
+.lib-row em {max-width:40%;margin:0;font-size:14px}
+.lib-row svg {flex:none}
+.lib-row svg:last-child {color:var(--yt-text-muted);margin-left:-6px}
+.lib-row+.lib-row:has(small){border-top:1px solid var(--yt-border-subtle)}
+.library .danger {color:#e04450}
+.lib-switch {width:44px;height:26px;background:var(--yt-text-muted);border-radius:14px;padding:3px;flex:none}
+.lib-switch:after {content:'';display:block;width:20px;height:20px;border-radius:50%;background:white;transition:transform .15s}
+.library [aria-checked=true] .lib-switch {background:#176bd8}
+.library [aria-checked=true] .lib-switch:after {transform:translateX(18px)}
+.library select {max-width:48%;min-height:42px;border:none;background:var(--yt-bg);color:var(--yt-blue);text-align:right;font-size:14px}
+.library input:not([hidden]),.library textarea {width:100%;min-width:0;border:none;background:var(--yt-chip-bg);padding:11px 14px;border-radius:10px;min-height:44px;font-size:16px}
+.library input[type=search] {margin:2px 0 10px}
+.library .primary,.library-tools button {padding:0 16px;white-space:nowrap;border-radius:22px;font-weight:600;font-size:14px;background:var(--yt-chip-bg)}
+.library .primary {background:var(--yt-text-primary);color:var(--yt-bg)}
+.library .primary:active:not(:disabled){color:var(--yt-text-primary)}
+.library .text-action,.transfer button,.edit-profile button[type=button],.photo {color:var(--yt-blue);font-size:14px}
+.library-tools,.create-list {gap:8px;margin:14px 0}
+.library-tools button:last-child {margin-left:auto}
+.edit-profile {display:grid;gap:12px}
+.edit-profile label {display:grid;gap:6px;font-weight:500;font-size:14px}
+.edit-profile .photo {justify-items:center;cursor:pointer}
+.edit-profile img {width:92px;height:92px}
+.saved {gap:4px;padding:7px 0}
+.saved>button:first-child {display:flex;justify-content:flex-start;text-align:left;gap:12px}
+.saved img {width:36%;aspect-ratio:16/9;object-fit:cover;border-radius:8px}
+.saved strong,.saved small {display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;overflow-wrap:anywhere}
+.saved small {-webkit-line-clamp:1}
+.transfer {padding:14px 0;border-bottom:1px solid var(--rule)}
+.transfer progress {width:100%;margin-top:8px;accent-color:var(--yt-blue)}
+.transfer button {margin-left:18px}
+.library .yt-clean-toast {pointer-events:none;white-space:normal;text-align:center}
