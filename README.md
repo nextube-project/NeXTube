@@ -6,7 +6,8 @@
 
 <p align="center">
   Watch videos, browse Shorts and listen to music on Android.<br />
-  Use local profiles without signing in to Google.
+  Use local profiles without signing in to Google.<br /><br />
+  <strong><a href="https://nextube-project.github.io/NeXTube/">Visit the NeXTube website and download the Android APK</a></strong>
 </p>
 
 <p align="center">
