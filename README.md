@@ -58,7 +58,13 @@ Compare the SHA-256 hash of `NeXTube-v1.3.2.apk` with the value below. On Window
 
 ## Screenshots
 
-These screenshots show an earlier release. The preview has updated controls and navigation.
+<p align="center">
+  <a href="screenshots/general-settings.png"><img src="screenshots/general-settings.png" width="300" alt="General settings in dark mode with a floating video above NeXTube’s navigation bar" /></a><br />
+  <em>Keep watching in the mini-player while you customize the bottom tabs.</em>
+</p>
+
+<details>
+<summary>View screenshots from an earlier release</summary>
 
 <p align="center">
   <img src="screenshots/home_feed.jpg" width="23%" alt="Home Feed" />
@@ -69,6 +75,8 @@ These screenshots show an earlier release. The preview has updated controls and 
   &nbsp;
   <img src="screenshots/you_profile.jpg" width="23%" alt="Profile & Settings" />
 </p>
+
+</details>
 
 ## Build and contribute
 
