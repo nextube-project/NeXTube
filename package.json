@@ -3,6 +3,7 @@
   "description": "A modern, sleek, fast video client with Picture-in-Picture floating miniplayer and real-time streams",
   "private": false,
   "version": "1.3.2",
+  "license": "GPL-3.0-only",
   "type": "module",
   "scripts": {
     "dev": "vite",

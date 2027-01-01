@@ -29,3 +29,7 @@ cd android
 ## Release signing
 
 The source contains no release keystore. Without signing settings, Gradle produces an unsigned release. For a signed build provide NEXTUBE_STORE_FILE (absolute path outside the project), NEXTUBE_STORE_PASSWORD, NEXTUBE_KEY_ALIAS and NEXTUBE_KEY_PASSWORD through your private build environment. Run the same sync steps and use :app:assembleRelease. Never commit the values. Review who could access the original signing archive before using the key again. Changing the signing identity can prevent upgrades.
+
+## Distributing builds after v1.3.2
+
+Include [GPLv3](LICENSE), the [original MIT notice](LICENSE-MIT) and applicable third-party notices. For each APK, provide the matching complete corresponding source, including build scripts, alongside the download. Keep release keystores and passwords private.

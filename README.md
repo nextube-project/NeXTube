@@ -12,7 +12,7 @@
 <p align="center">
   <a href="https://github.com/nextube-project/NeXTube/releases/latest"><img src="https://img.shields.io/github/v/release/nextube-project/NeXTube?label=stable&color=24834a" alt="Latest stable release" /></a>
   <a href="https://github.com/nextube-project/NeXTube/releases/tag/v1.3.2"><img src="https://img.shields.io/badge/preview-v1.3.2-e50943" alt="Preview v1.3.2" /></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-555" alt="MIT license" /></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-GPL--3.0--only-555" alt="GPL-3.0-only license" /></a>
   <a href="https://t.me/nextubeproject"><img src="https://img.shields.io/badge/Telegram-Updates-228acb" alt="Telegram updates" /></a>
 </p>
 
@@ -80,4 +80,8 @@ Follow [@nextubeproject on Telegram](https://t.me/nextubeproject) for release an
 
 ## License
 
-NeXTube is available under the [MIT License](LICENSE). It is an independent project and is not affiliated with or endorsed by Google or YouTube.
+NeXTube is licensed under the [GNU General Public License version 3 only](LICENSE) (`GPL-3.0-only`) from this change forward.
+
+The [v1.3.2 source](https://github.com/nextube-project/NeXTube/tree/v1.3.2) remains available under MIT. The [original MIT notice](LICENSE-MIT) continues to apply to the code incorporated from that release. Third-party components retain their respective licenses.
+
+NeXTube is an independent project and is not affiliated with or endorsed by Google or YouTube.
