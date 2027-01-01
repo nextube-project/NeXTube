@@ -92,7 +92,7 @@ Compare the SHA-256 hash of `NeXTube-v1.3.2.apk` with the value below. On Window
 
 See [BUILD.md](BUILD.md) for setup, testing and Android signing instructions. NeXTube uses React, Capacitor and Android Media3.
 
-[Report an issue](https://github.com/nextube-project/NeXTube/issues) with your app version, device, Android version and steps to reproduce the problem. For playback issues, include the playback engine shown in **Playback details** and the error message.
+[Get help](SUPPORT.md) · [Report a bug or suggest a feature](https://github.com/nextube-project/NeXTube/issues/new/choose) · [Contribute](CONTRIBUTING.md) · [Code of conduct](CODE_OF_CONDUCT.md) · [Report a security issue privately](SECURITY.md)
 
 Follow [@nextubeproject on Telegram](https://t.me/nextubeproject) for release announcements.
 

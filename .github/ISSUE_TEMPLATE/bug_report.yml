@@ -1,0 +1,38 @@
+name: Bug report
+description: Report a reproducible problem in NeXTube.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Search existing issues first. Remove personal details, tokens and private URLs.
+        [Report vulnerabilities privately](https://github.com/nextube-project/NeXTube/blob/main/SECURITY.md).
+  - type: input
+    id: version
+    attributes:
+      label: "NeXTube version and build"
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: "Device model and Android version"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: "Steps to reproduce"
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: "What happened and what did you expect?"
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: "Playback engine, timestamp, download progress or redacted error message"
+    validations:
+      required: false

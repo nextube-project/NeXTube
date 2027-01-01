@@ -1,0 +1,26 @@
+name: Feature request
+description: Suggest an improvement to NeXTube.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Search existing issues first. Remove personal details, tokens and private URLs.
+        [Report vulnerabilities privately](https://github.com/nextube-project/NeXTube/blob/main/SECURITY.md).
+  - type: textarea
+    id: problem
+    attributes:
+      label: "What is difficult to do today?"
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: "How should it work?"
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: "Alternatives or examples"
+    validations:
+      required: false
